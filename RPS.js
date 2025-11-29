@@ -12,4 +12,13 @@ function getComputerChoice() {
 
 }
 
-alert(getComputerChoice())
+function getHumanChoice() {
+    let choice = prompt("What's your choice?")
+    while ((choice != "rock") && (choice != "paper") && (choice != "scissors")) {
+        alert("Incorrect choice");
+        choice = prompt("What's your choice?");
+    }
+    return choice;
+}
+
+alert(getHumanChoice());
