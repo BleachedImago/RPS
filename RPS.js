@@ -41,8 +41,18 @@ function playRound(humanChoice, computerChoice) {
 
 }
 
-for (let i = 0; i < 5; i++) {
-    playRound(getHumanChoice(), getComputerChoice());
-    console.log("human = " + humanScore);
-    console.log("computer = " + computerScore);
+function playGame() { 
+    for (let i = 0; i < 5; i++) {
+        playRound(getHumanChoice(), getComputerChoice());
+    }
+    
+    if (humanScore == computerScore) {
+        console.log("Tie game! " + "Your score: " + humanScore + " Computer score: " + computerScore)
+    } else if (humanScore > computerScore) {
+        console.log("You win the game! " + "Your score: " + humanScore + " Computer score: " + computerScore)
+    } else {
+        console.log("You lose the game! " + "Your score: " + humanScore + " Computer score: " + computerScore)
+    }
 }
+
+playGame();
